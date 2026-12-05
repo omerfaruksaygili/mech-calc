@@ -1,16 +1,22 @@
 # mech-calc
 
-A modular command-line engineering calculator built in Python for fundamental mechanical engineering calculations.
+A modular mechanical engineering calculator and data-visualization toolkit built in **Python** and **MATLAB**.
 
 ## Features
-- **Torque Calculation:** Computes torque ($T = \frac{9549 \cdot P}{n}$) from power (kW) and rotational speed (rpm)
-- **Normal Stress Calculation:** Computes axial stress ($\sigma = F / A$) for circular cross-sections from force (N) and diameter (mm)
+- **Torque Calculation & Curve:** Computes torque ($T = \frac{9549 \cdot P}{n}$), plots the torque–speed curve, and exports `tork_verisi.csv`
+- **Normal Stress Calculation & Curve:** Computes axial stress ($\sigma = F / A$) for circular cross-sections and plots stress vs. diameter
+- **Spring Force & Energy Plot:** Computes Hooke's law force ($F = k \cdot x$) and visualizes stored elastic energy ($E = \frac{1}{2}kx^2$)
 - **Unit Converter:** Converts `bar -> MPa`, `kW -> HP`, and `mm -> inch`
-- **Spring Force Calculation:** Computes Hooke's law spring force ($F = k \cdot x$)
-- **Input Validation:** Handles non-numeric inputs and invalid zero/negative physical parameters safely without crashing
+- **MATLAB Data Bridge (`matlab_analiz.m`):** Reads Python-generated `tork_verisi.csv` to compute summary statistics and plot curves in MATLAB
+
+## Sample Outputs
+[tork_egrisi.png]
+[gerilme_egrisi.png]
+[yay_grafigi.png]
 
 ## Usage
-```bash
-python engineering_calculations.py
+    pip install matplotlib
+    python engineering_calculations.py
+
 ## Author
 Ömer Faruk Saygılı — Mechanical Engineering Student, Istanbul University-Cerrahpaşa
