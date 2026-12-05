@@ -12,3 +12,5 @@ A modular command-line engineering calculator built in Python for fundamental me
 ## Usage
 ```bash
 python engineering_calculations.py
+## Author
+Ömer Faruk Saygılı — Mechanical Engineering Student, Istanbul University-Cerrahpaşa
